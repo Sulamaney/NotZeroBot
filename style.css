@@ -1,0 +1,153 @@
+.chatrooms {
+    background-color: #2D58C5;
+    text-align: center;
+    color: white;
+    font-size: 35px;
+    position: sticky;
+    top: 0;
+    margin-top: -45px;
+}
+.body {
+    width: 500px;
+    height: auto;
+    margin: 0px auto;
+    padding: 0px auto;
+    
+}
+.one {
+    background-color: #295EE3;
+    padding: 10px;
+    color: white;
+    border-radius: 15px;
+    line-height: 0.2;
+    box-sizing: fit-content;
+    width: fit-content;
+    padding-right: 25%;
+    margin-left: 35%;
+    margin-top: -25px;
+    
+}
+.two {
+    background-color: #DDDDDD;
+    padding: 10px;
+    color: black;
+    border-radius: 15px;
+    line-height: 0.2;
+    width: fit-content;
+    padding-right: 25%;
+    
+}
+.three {
+    background-color: #295EE3;
+    padding: 10px;
+    color: white;
+    border-radius: 15px;
+    width: fit-content;
+    padding-right: 10%;
+    margin-left: 35%;
+    line-height: 0.2;
+    
+}
+
+.four {
+    background-color: #DDDDDD;
+    padding: 10px;
+    color: black;
+    border-radius: 15px;
+    line-height: 0.2;
+    width: fit-content;
+    padding-right: 25%;
+    
+}
+.five {
+    background-color: #295EE3;
+    padding: 10px;
+    color: white;
+    box-sizing: fit-content;
+    border-radius: 15px;
+    
+    width: fit-content;
+    line-height: 0.9;
+    margin-left: 35%;
+}
+.six {
+    background-color: #DDDDDD;
+    padding: 10px;
+    color: black;
+    box-sizing: fit-content;
+    border-radius: 15px;
+    line-height: 0.2;
+    width: fit-content;
+    padding-right: 25%;
+    
+}
+.seven {
+    background-color: #295EE3;
+    padding: 10px;
+    color: white;
+    box-sizing: fit-content;
+    border-radius: 15px;
+    line-height: 0.2;
+    width: fit-content;
+    padding-right: 25%;
+    margin-left: 35%;
+}
+.chatcontainer {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 2%;
+}
+.place {
+    color: white;
+}
+.footer {
+    position: fixed;
+    bottom: 0;
+    background-color: blue;
+    text-align: center;
+    padding: 10px;
+    gap: 10px;
+    
+}
+.names {
+    font-weight: bold;
+    font-size: 10px;
+}
+.time {
+    font-size: 11px;
+    
+}
+.text {
+    font-size: 18px;
+
+}
+.btn {
+    color: black;
+    display: flex;
+    gap: 20px;
+    position: sticky;
+    bottom: 0;
+    padding: 10px;
+    border-top: 1px solid #DDDDDD;
+    background-color: white;
+}
+.holder {
+    border: 1px solid #DDDDDD;
+    border-radius: 30px;
+    padding: 10px;
+    width: 70%;
+}
+.sendbtn {
+    background-color: #2D58C5;
+    color: white;
+    border: none;
+    border-radius: 30px;
+    padding: 12px 12px 12px 12px;
+    cursor: pointer;
+    font-size: 10px;
+}
+.main {
+    border-radius: 20px;
+}
+
